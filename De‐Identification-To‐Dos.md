@@ -6,7 +6,7 @@ Annotation will be performed using the [OHNLP MedTator](https://www.github.com/O
 
 The annotation schema to be used can be found within this repository, under the name [MedTator_PHI_Schema.dtd](https://github.com/chorus-ai/deidentification_notes/blob/main/MedTator_PHI_Schema.dtd)
 
-A video guide to how to use the MedTator annotation tool can be found [Here](https://drive.google.com/file/d/1w-Ua27zwINfpX5po5SkPRx9js2oeIvLt/view?usp=drive_link)
+A video guide to how to use the MedTator annotation tool can be found [Here](https://drive.google.com/file/d/1w-Ua27zwINfpX5po5SkPRx9js2oeIvLt/view?usp=drive_link) starting around 3:10
 
 ## Install computational de-identification pipeline and link it to local data
 
